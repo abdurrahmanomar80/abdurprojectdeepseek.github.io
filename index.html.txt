@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdur Rahman Omar | ইসলামিক স্কলার ও গবেষক</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --secondary: #d4af37;
+      --light-bg: #f9f9f9;
+      --dark-text: #1e293b;
+      --light-text: #64748b;
+      --white: #ffffff;
+      --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      --radius: 12px;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Noto Sans Bengali', 'Poppins', sans-serif;
+      background: var(--light-bg);
+      color: var(--dark-text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    /* Header */
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: var(--white);
+      padding: 60px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%230f766e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+      opacity: 0.1;
+    }
+    
+    .profile-container {
+      position: relative;
+      z-index: 1;
+    }
+    
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid rgba(255, 255, 255, 0.2);
+      margin: 0 auto 25px;
+      background: linear-gradient(45deg, #0f766e, #d4af37);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 60px;
+      color: white;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+    
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    
+    .subtitle {
+      font-size: 18px;
+      opacity: 0.95;
+      max-width: 700px;
+      margin: 0 auto 20px;
+    }
+    
+    .tagline {
+      font-size: 16px;
+      font-weight: 300;
+      margin-top: 15px;
+      opacity: 0.9;
+      font-style: italic;
+    }
+    
+    /* Navigation */
+    nav {
+      background: var(--white);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      padding: 20px 0;
+    }
+    
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+    
+    .nav-links li {
+      margin-left: 30px;
+    }
+    
+    .nav-links a {
+      text-decoration: none;
+      color: var(--dark-text);
+      font-weight: 500;
+      padding: 20px 0;
+      transition: color 0.3s;
+      position: relative;
+    }
+    
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+    
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 15px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--primary);
+      transition: width 0.3s;
+    }
+    
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+    
+    /* Sections */
+    .section {
+      background: var(--white);
+      padding: 50px 40px;
+      margin: 40px auto;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      max-width: 1100px;
+    }
+    
+    .section-title {
+      color: var(--primary);
+      margin-bottom: 25px;
+      font-size: 28px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .section-title i {
+      margin-right: 15px;
+      background: linear-gradient(45deg, var(--primary), var(--primary-dark));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    /* About Section */
+    .about-content {
+      font-size: 17px;
+      line-height: 1.8;
+    }
+    
+    .about-content p {
+      margin-bottom: 20px;
+    }
+    
+    /* Interests Section */
+    .interests-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+    
+    .interest-card {
+      background: var(--light-bg);
+      border-radius: var(--radius);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-top: 4px solid var(--primary);
+    }
+    
+    .interest-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .interest-card i {
+      font-size: 36px;
+      color: var(--primary);
+      margin-bottom: 15px;
+    }
+    
+    .interest-card h3 {
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+    }
+    
+    /* Goals Section */
+    .goal-content {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+    
+    .goal-text {
+      flex: 1;
+    }
+    
+    .goal-visual {
+      flex: 1;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      padding: 30px;
+      border-radius: var(--radius);
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(15, 118, 110, 0.2);
+    }
+    
+    .goal-visual h3 {
+      margin-bottom: 15px;
+      font-size: 22px;
+    }
+    
+    /* Education Section */
+    .education-timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 40px auto 0;
+    }
+    
+    .education-timeline::before {
+      content: '';
+      position: absolute;
+      left: 30px;
+      top: 0;
+      height: 100%;
+      width: 2px;
+      background: var(--primary);
+    }
+    
+    .timeline-item {
+      position: relative;
+      margin-bottom: 30px;
+      padding-left: 70px;
+    }
+    
+    .timeline-year {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 60px;
+      height: 60px;
+      background: var(--primary);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 14px;
+      z-index: 1;
+    }
+    
+    .timeline-content {
+      background: var(--light-bg);
+      padding: 20px;
+      border-radius: var(--radius);
+    }
+    
+    .timeline-content h3 {
+      color: var(--primary-dark);
+      margin-bottom: 5px;
+    }
+    
+    /* Contact Section */
+    .contact-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      background: var(--light-bg);
+      border-radius: var(--radius);
+      transition: all 0.3s;
+    }
+    
+    .contact-item:hover {
+      background: var(--primary);
+      color: white;
+    }
+    
+    .contact-item:hover i {
+      color: white;
+    }
+    
+    .contact-item i {
+      font-size: 24px;
+      color: var(--primary);
+      margin-right: 15px;
+      width: 30px;
+    }
+    
+    /* Footer */
+    footer {
+      background: var(--primary-dark);
+      color: var(--white);
+      padding: 50px 20px 30px;
+      text-align: center;
+      margin-top: 60px;
+    }
+    
+    .footer-content {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    
+    .social-links {
+      display: flex;
+      justify-content: center;
+      margin: 30px 0;
+    }
+    
+    .social-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 50px;
+      height: 50px;
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      border-radius: 50%;
+      margin: 0 10px;
+      font-size: 20px;
+      transition: all 0.3s;
+      text-decoration: none;
+    }
+    
+    .social-links a:hover {
+      background: var(--secondary);
+      transform: translateY(-5px);
+    }
+    
+    .copyright {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 14px;
+      opacity: 0.8;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 992px) {
+      .goal-content {
+        flex-direction: column;
+      }
+      
+      .goal-visual {
+        width: 100%;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 32px;
+      }
+      
+      .subtitle {
+        font-size: 16px;
+      }
+      
+      .section {
+        padding: 30px 20px;
+        margin: 30px 20px;
+      }
+      
+      .nav-container {
+        flex-direction: column;
+        padding: 10px 20px;
+      }
+      
+      .nav-links {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      
+      .nav-links li {
+        margin: 0 10px;
+      }
+      
+      .nav-links a {
+        padding: 10px 0;
+      }
+      
+      .education-timeline::before {
+        left: 20px;
+      }
+      
+      .timeline-item {
+        padding-left: 50px;
+      }
+      
+      .timeline-year {
+        width: 40px;
+        height: 40px;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <div class="container profile-container">
+      <div class="profile-img">
+        <i class="fas fa-user-graduate"></i>
+      </div>
+      <h1>আবদুর রহমান ওমর</h1>
+      <p class="subtitle">ইন্টারন্যাশনাল ইসলামিক ইউনিভার্সিটি চট্টগ্রাম (IIUC) | কুরআনিক সায়েন্স ও ইসলামিক স্টাডিজ</p>
+      <p class="tagline">"জ্ঞানের আলোয় আলোকিত জীবন, গবেষণায় নিবেদিত প্রাণ"</p>
+    </div>
+  </header>
+  
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="#" class="logo">আর. ওমর</a>
+      <ul class="nav-links">
+        <li><a href="#about"><i class="fas fa-user"></i> আমার সম্পর্কে</a></li>
+        <li><a href="#interests"><i class="fas fa-star"></i> আগ্রহের বিষয়</a></li>
+        <li><a href="#education"><i class="fas fa-graduation-cap"></i> শিক্ষা</a></li>
+        <li><a href="#goals"><i class="fas fa-bullseye"></i> লক্ষ্য</a></li>
+        <li><a href="#contact"><i class="fas fa-envelope"></i> যোগাযোগ</a></li>
+      </ul>
+    </div>
+  </nav>
+  
+  <!-- About Section -->
+  <section id="about" class="section container">
+    <h2 class="section-title"><i class="fas fa-user-circle"></i> আমার সম্পর্কে</h2>
+    <div class="about-content">
+      <p>
+        আমি আবদুর রহমান ওমর। ইন্টারন্যাশনাল ইসলামিক ইউনিভার্সিটি চট্টগ্রাম (IIUC)-এর
+        কুরআনিক সায়েন্স ও ইসলামিক স্টাডিজ বিভাগে অধ্যয়নরত একজন শিক্ষার্থী।
+        কুরআন, হাদিস, আরবি ভাষা ও ইসলামি গবেষণা আমার প্রধান আগ্রহের বিষয়।
+      </p>
+      <p>
+        পাশাপাশি আমি আধুনিক জ্ঞান, প্রযুক্তি, লেখালেখি, গবেষণা পদ্ধতি এবং দীর্ঘমেয়াদি
+        ব্যবসায়িক পরিকল্পনা নিয়েও আগ্রহী। আমি বিশ্বাস করি—ইলম ও বাস্তব জীবনের দক্ষতার
+        সমন্বয়ই একজন মানুষকে পূর্ণতা দেয়।
+      </p>
+      <p>
+        বর্তমানে আমি ইসলামিক গবেষণার পাশাপাশি প্রযুক্তি ও আধুনিক শিক্ষাধারার সমন্বয়ে
+        একটি দক্ষ ও ভারসাম্যপূর্ণ জেনারেশন গঠনের লক্ষ্যে কাজ করছি।
+      </p>
+    </div>
+  </section>
+  
+  <!-- Interests Section -->
+  <section id="interests" class="section container">
+    <h2 class="section-title"><i class="fas fa-star"></i> আমার আগ্রহের বিষয়</h2>
+    <div class="interests-container">
+      <div class="interest-card">
+        <i class="fas fa-book-quran"></i>
+        <h3>কুরআনিক সায়েন্স ও তাফসীর</h3>
+        <p>কুরআনের গভীর অর্থ, তাফসীর ও বিজ্ঞানসম্মত ব্যাখ্যা নিয়ে গবেষণা</p>
+      </div>
+      <div class="interest-card">
+        <i class="fas fa-language"></i>
+        <h3>আরবি ভাষা ও সাহিত্য</h3>
+        <p>আরবি ব্যাকরণ, সাহিত্য ও ক্লাসিক্যাল টেক্সট অধ্যয়ন</p>
+      </div>
+      <div class="interest-card">
+        <i class="fas fa-search"></i>
+        <h3>গবেষণা ও রচনাশৈলী</h3>
+        <p>গবেষণা পদ্ধতি, কাঠামোগত লেখালেখি ও একাডেমিক প্রকাশনা</p>
+      </div>
+      <div class="interest-card">
+        <i class="fas fa-chart-line"></i>
+        <h3>ব্যবসায়িক পরিকল্পনা</h3>
+        <p>দীর্ঘমেয়াদি ব্যবসায়িক মডেল ও শিল্প পরিকল্পনা</p>
+      </div>
+      <div class="interest-card">
+        <i class="fas fa-laptop-code"></i>
+        <h3>প্রযুক্তি ও এআই</h3>
+        <p>আধুনিক প্রযুক্তি, কৃত্রিম বুদ্ধিমত্তা ও দক্ষতা উন্নয়ন</p>
+      </div>
+      <div class="interest-card">
+        <i class="fas fa-pen-fancy"></i>
+        <h3>লেখালেখি ও প্রকাশনা</h3>
+        <p>ইসলামিক সাহিত্য রচনা ও জ্ঞানভিত্তিক কন্টেন্ট তৈরি</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Education Section -->
+  <section id="education" class="section container">
+    <h2 class="section-title"><i class="fas fa-graduation-cap"></i> শিক্ষাগত যোগ্যতা</h2>
+    <div class="education-timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">বর্তমান</div>
+        <div class="timeline-content">
+          <h3>কুরআনিক সায়েন্স ও ইসলামিক স্টাডিজ</h3>
+          <p><strong>ইন্টারন্যাশনাল ইসলামিক ইউনিভার্সিটি চট্টগ্রাম (IIUC)</strong></p>
+          <p>ইসলামিক স্টাডিজে ব্যাচেলর ডিগ্রি অর্জনের পথে। কুরআনিক সায়েন্স, হাদীস, ফিকহ, ইসলামিক ইতিহাস ও আরবি সাহিত্যে বিশেষজ্ঞতা অর্জন।</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">২০২৩</div>
+        <div class="timeline-content">
+          <h3>হিফজুল কুরআন ও ইসলামিক স্টাডিজ</h3>
+          <p><strong>মাদ্রাসা শিক্ষা বোর্ড</strong></p>
+          <p>পূর্ণ কুরআন হিফজ সম্পন্ন করে উচ্চ মাধ্যমিক স্তরের ইসলামিক শিক্ষা। তাজবিদ ও কুরআন তিলাওয়াতের সার্টিফিকেশন অর্জন।</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">২০২১</div>
+        <div class="timeline-content">
+          <h3>দাখিল পরীক্ষা (মানবিক)</h3>
+          <p><strong>মাদ্রাসা শিক্ষা বোর্ড</strong></p>
+          <p>ইসলামিক স্টাডিজ, আরবি, বাংলা, ইংরেজি ও সাধারণ বিজ্ঞান বিষয়ে উচ্চ নম্বরসহ উত্তীর্ণ।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Goals Section -->
+  <section id="goals" class="section container">
+    <h2 class="section-title"><i class="fas fa-bullseye"></i> আমার লক্ষ্য ও উদ্দেশ্য</h2>
+    <div class="goal-content">
+      <div class="goal-text">
+        <p>
+          আমার লক্ষ্য হলো ইসলামি জ্ঞানে পারদর্শী হওয়া এবং সেই জ্ঞানকে আধুনিক বিশ্বের
+          বাস্তবতা ও সমস্যার সমাধানে কাজে লাগানো। ভবিষ্যতে একজন গবেষক, লেখক ও
+          সমাজের জন্য উপকারী মানুষ হতে চাই।
+        </p>
+        <p>
+          আমি বিশ্বাস করি ইসলামি জ্ঞানচর্চা ও আধুনিক বিজ্ঞানের সমন্বয়ে একটি উন্নত
+          সমাজ গঠন সম্ভব। আমার গবেষণা ও লেখালেখির মাধ্যমে আমি ইসলামের মৌলিক শিক্ষাকে
+          সমসাময়িক প্রেক্ষাপটে উপস্থাপন করতে চাই।
+        </p>
+        <p>
+          দীর্ঘমেয়াদী লক্ষ্য হিসেবে আমি একটি ইসলামিক রিসার্চ ইনস্টিটিউট প্রতিষ্ঠা
+          করতে চাই, যেখানে যুগোপযোগী গবেষণা ও ইসলামিক জ্ঞানের প্রচার-প্রসার হবে।
+        </p>
+      </div>
+      <div class="goal-visual">
+        <h3>আমার ভিশন ২০৩০</h3>
+        <p><i class="fas fa-book-open fa-2x" style="margin-bottom: 15px;"></i></p>
+        <p>ইসলামিক গবেষণায় পিএইচডি ডিগ্রী অর্জন</p>
+        <p><i class="fas fa-pen-nib fa-2x" style="margin: 15px 0;"></i></p>
+        <p>৫টি ইসলামিক বিষয়ে বই প্রকাশ</p>
+        <p><i class="fas fa-chalkboard-teacher fa-2x" style="margin: 15px 0;"></i></p>
+        <p>তরুণ প্রজন্মের জন্য ইসলামিক শিক্ষা প্ল্যাটফর্ম তৈরি</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Contact Section -->
+  <section id="contact" class="section container">
+    <h2 class="section-title"><i class="fas fa-envelope"></i> যোগাযোগ</h2>
+    <div class="contact-info">
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <h3>ইমেইল</h3>
+          <p>abdur.rahman@example.com</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-phone"></i>
+        <div>
+          <h3>ফোন</h3>
+          <p>+৮৮০ ১৭XX XXX XXX</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <h3>ঠিকানা</h3>
+          <p>ইন্টারন্যাশনাল ইসলামিক ইউনিভার্সিটি চট্টগ্রাম, বাংলাদেশ</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-university"></i>
+        <div>
+          <h3>ইনস্টিটিউশন</h3>
+          <p>IIUC - কুরআনিক সায়েন্স বিভাগ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <h2 style="font-size: 28px; margin-bottom: 10px;">আবদুর রহমান ওমর</h2>
+      <p>ইসলামিক স্কলার, গবেষক ও শিক্ষার্থী</p>
+      
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-researchgate"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+      
+      <div class="copyright">
+        © ২০২৬ | আবদুর রহমান ওমর | সর্বস্বত্ব সংরক্ষিত
+        <p style="margin-top: 10px; font-size: 13px;">এই ওয়েবসাইটটি ইসলামিক জ্ঞান প্রচার ও গবেষণার উদ্দেশ্যে তৈরি</p>
+      </div>
+    </div>
+  </footer>
+  
+  <script>
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        if(targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if(targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+    
+    // Add active class to nav links on scroll
+    window.addEventListener('scroll', function() {
+      const sections = document.querySelectorAll('section');
+      const navLinks = document.querySelectorAll('.nav-links a');
+      
+      let current = '';
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        
+        if(scrollY >= (sectionTop - 100)) {
+          current = section.getAttribute('id');
+        }
+      });
+      
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if(link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+    
+    // Simple animation for interest cards on scroll
+    const observerOptions = {
+      threshold: 0.1
+    };
+    
+    const observer = new IntersectionObserver(function(entries) {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+    
+    // Observe interest cards
+    document.querySelectorAll('.interest-card').forEach(card => {
+      card.style.opacity = '0';
+      card.style.transform = 'translateY(20px)';
+      card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>
